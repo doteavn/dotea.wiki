@@ -2,6 +2,9 @@ Công ty TNHH dotea chuyên sản xuất trà và gia công trà theo ý của k
 
 Nguồn nguyên liệu làm trà sữa tại chúng tôi có tới hàng trăm mẫu trà như trà đen, trà ô long vảy, trà thái xanh...để quý khách có thể test kiểm nghiệm và chọn loại phù hợp với mình nhất.
 
+Giới thiệu không gian bên ngoài và bên trong công ty:
+![bảng hiệu công ty dotea](https://cdn-images-1.medium.com/max/800/1*sWPQMXlfJSumhmsDT23Y1Q.jpeg)
+![kệ trưng bày nguyên liệu trà sữa](https://cdn-images-1.medium.com/max/800/1*ORr0oobTDbSPGEJfPRO4gA.jpeg)
 Liên hệ với chúng tôi:
 dotea
 
