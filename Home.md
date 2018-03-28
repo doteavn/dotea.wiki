@@ -5,6 +5,14 @@ Nguồn nguyên liệu làm trà sữa tại chúng tôi có tới hàng trăm m
 Giới thiệu không gian bên ngoài và bên trong công ty:
 ![bảng hiệu công ty dotea](https://cdn-images-1.medium.com/max/800/1*sWPQMXlfJSumhmsDT23Y1Q.jpeg)
 ![kệ trưng bày nguyên liệu trà sữa](https://cdn-images-1.medium.com/max/800/1*ORr0oobTDbSPGEJfPRO4gA.jpeg)
+![kệ trưng bày trà đen](https://cdn-images-1.medium.com/max/800/1*tWUKA0DW5C4Ez0np9AaJlA.jpeg)
+![kệ trưng bày trà cao cấp](https://cdn-images-1.medium.com/max/800/1*Hy-S1Rv_IMFiTGi3dTBrgQ.jpeg)
+![mặt trước văn phòng dotea hình 1](https://cdn-images-1.medium.com/max/600/1*5fHOAWY4MZ1DrTNx-lNPqA.jpeg)
+![mặt trước văn phòng dotea phần 2](https://cdn-images-1.medium.com/max/400/1*OOS-jZh_2-URCe9rHMuvTw.jpeg)
+![mặt trước văn phòng dotea phần 3](https://cdn-images-1.medium.com/max/400/1*tKACMZ11q-artQechorSTg.jpeg)
+![chổ test trà các loại](https://cdn-images-1.medium.com/max/800/1*i48ISvVqzf_fH9kLx1tIYQ.jpeg)
+![không gian nhân viên làm việc trong văn phòng dotea](https://cdn-images-1.medium.com/max/600/1*aAFDsyJAjQjfSaszMAPqpQ.jpeg)
+![không gian làm việc tại dotea](https://cdn-images-1.medium.com/max/600/1*_ju3QGC-TDiRcDBW1hZelw.jpeg)
 Liên hệ với chúng tôi:
 dotea
 
